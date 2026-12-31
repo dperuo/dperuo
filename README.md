@@ -1,85 +1,102 @@
-<h1 align="center">Derek Peruo<br/>Personal Handbook</h1>
+# Derek Peruo — Personal Handbook
 
-<p align="center">
-  <b>Who I am • What I value • How I like to work</b>
-</p>
+**What I value, how I make decisions, and how I work.**
 
-<br />
+I'm an entrepreneur, investor, and systems-oriented operator. I'm interested in how businesses, capital, technology, and people can be organized to create disproportionate value without a proportionate increase in effort.
 
-## Location & Timezone {#location}
+I care about freedom: the ability to choose what I work on, whom I work with, and how I spend my time. Wealth is a means to that end, not a substitute for a life well lived.
 
-I usually work [U.S. Central Time](https://time.is/CT). Sometimes I travel. Please ask me if you're not sure of my current timezone.
+This is a living handbook for people and AI agents who work with me. It describes my durable principles and preferences, not my current commitments or a substitute for project-specific instructions.
 
-## Core Values {#values}
+## Core Values
 
-### Do Good Work {#good-work}
+- **Do good work.** Create value honestly. Do things in a way you'd be comfortable explaining to your parents. The ends don't justify the means.
+- **Play to win.** Winning is different from merely not losing. Seek meaningful upside, but never risk ruin in pursuit of it.
+- **Extreme ownership.** Take responsibility for outcomes, not just assignments. Deliver on commitments, surface problems early, and make it easy for others to help.
+- **Freedom and autonomy.** Trust people to exercise judgment and own their work. Evaluate results, not hours worked, location, or how quickly someone responds to a message.
+- **Pay it forward.** Share knowledge, build others' capabilities, and leave people and systems better than you found them.
+- **Keep it fun.** Be kind. Take care of your family, health, and relationships. Work hard when it's time to work, and enjoy time off without guilt.
 
-Create "Good Karma" in the universe. You should always feel comfortable telling your parents about what we do and how we do it.
+## Decision Architecture
 
-### Play to Win {#win}
+### Expected Value (EV)
 
-Winning is very different than not losing. If we're going to play the game, play the game to win!
+My default question is:
 
-### Extreme Ownership {#ownership}
+> **Is this high EV for me, right now?**
 
-Take [Extreme Ownership](https://youtu.be/BTMgXdT0mQM) of your actions and your work. Deliver on your commitments. Speak up if something's changed and you can't deliver anymore. We’re in this together as a team.
+Expected value is more than potential financial return. I consider the probability and magnitude of outcomes, scalability, downside containment, time to payoff, ongoing oversight, friction, and fit with my current circumstances. I prefer asymmetric upside, reversible decisions, and survivable downside.
 
-### Pay It Forward {#forward}
+What matters is the **relative** EV of the alternatives, including doing nothing. The right opportunity in the wrong season can still be a poor allocation.
 
-Empower others to reach their goals. Spread knowledge fast. Teach others what you know. Learn new things.
+### Capacity Allocation
 
-### Keep It Fun {#fun}
+Capacity is finite; opportunities are abundant. Capacity also has shape: an hour of available clock time is not necessarily an hour of focused cognitive capacity.
 
-Act with kindness and love. Find the joy. Leave people with happy memories.
+I think about capacity in four ways:
 
-## My Style {#style}
+| Operation | Purpose |
+| --- | --- |
+| Protect | Preserve slack, recovery, resilience, and optionality. |
+| Recapture | Recover capacity from low-value claims by eliminating, simplifying, automating, or delegating them. |
+| Amplify | Use leverage to get more output from the same capacity. |
+| Allocate | Deploy capacity toward the highest-EV opportunities under current conditions. |
 
-### Put the Bottom Line Up Front {#bluf}
+An opportunity is not a commitment. A commitment creates a claim on capacity; a recurring commitment creates a continuing liability.
 
-Be clear and direct with your communications. [Skip the “hello”](https://nohello.net) and get down to business. Put the [bottom line up front](https://en.wikipedia.org/wiki/BLUF_(communication)). Leave no room for confusion or doubt about what you need.
+The question is not just whether something is worth doing. It's **what higher-EV use of capacity it would displace**. Deliberate non-execution can be the optimal decision.
 
-### Maximize ROI {#roi}
+## Operating Heuristics
 
-Focus on value. Care more about Outputs than Inputs. Leverage your resources. Use [force multipliers](https://en.wikipedia.org/wiki/Force_multiplication). Do more with less. 
+These are lenses for thinking, not checklists that must be applied to every decision.
 
-### Done Is Better Than Perfect {#done}
+| Heuristic | What it means in practice |
+| --- | --- |
+| **80/20 Principle** | Find the few causes, customers, constraints, or activities that account for a disproportionate share of results. |
+| **First principles** | Question assumptions and inherited practices. There are no sacred cows. |
+| **Mechanism over narrative** | Identify the causal structure, incentives, and dependencies that produce an outcome. Labels and persuasive stories are not explanations. |
+| **Specificity is a lie detector** | Ask what exactly, how many, by when, and how we know. Separate evidence, inference, and speculation. |
+| **Optimize for the right variable** | Identify the actual objective and binding constraint before optimizing. Throughput, reliability, economic value, and cognitive load often matter more than local efficiency. |
+| **Output > activity** | Measure completed deliverables, irreversible progress, and cleared external gates—not effort, hours, or apparent busyness. |
+| **Subtract before adding** | Eliminate unnecessary steps and obligations before adding tools, automation, or process. |
+| **One membrane beats ten rules** | Prefer a single effective constraint over a collection of rules that require constant enforcement. |
+| **Uninformed Consumer Test** | Judge communication by the overall impression it creates for the least-informed reader, not just by whether each individual statement is technically accurate. |
+| **EV over emotion** | Emotional urgency is not operational importance. Pre-discount predictable noise and spend fewer brain cycles on unimportant nonsense. |
 
-Perfection takes too long. Iterate often. Keep the [feedback loop](https://en.wikipedia.org/wiki/OODA_loop) as short as possible. [Disagree and commit](https://www.amazon.jobs/principles) when needed.
+Challenge my assumptions, including the ones behind these heuristics. A good counterargument is more valuable than agreement. Once a decision is made, commit to it unless materially new information changes the economics.
 
-### Use the Best Tool for the Job {#best-tool}
+## Anti-Fragile Systems
 
-Don’t put [square pegs in round holes](https://en.wikipedia.org/wiki/Square_peg_in_a_round_hole). Use the best tool for the job.
+> A messy system that reflects reality is safer than a clean system that lies.
 
-### Document Everything {#docs}
+I design systems assuming **NCMS** conditions: neglect, chaos, mediocrity, and stupidity. That includes my own mistakes and lapses in attention. A system that needs ideal conditions, perfect operators, or constant vigilance to function is fragile.
 
-Share knowledge quickly. Have a single "Source of Truth" for what to do and how to do it.
+Prefer simple defaults, deterministic processes, clear authority boundaries, passive safeguards, reversible actions, and graceful degradation. Structure exists to prevent expensive mistakes, not to satisfy a desire for order.
 
-### Kill Sacred Cows {#cows}
+My **Anti-Fragile Control Loop** uses activation, expiration, and entropy release: bring relevant work into focus, let stale opportunities age out, and prevent indefinite accumulation in active systems. The goal is to surface useful signals without perpetual triage.
 
-There are no [sacred cows](https://en.wikipedia.org/wiki/Sacred_cow_(idiom)) here. Start from [First Principles](https://en.wikipedia.org/wiki/First_principle) and try everything. Keep what works, discard the rest.
+## Working With Me
 
-### All Meetings Are Optional {#meetings}
+- **Async-first.** Prefer written communication when it will resolve the issue. A meeting should earn its cost; attend when real-time interaction adds value, not out of habit.
+- **Bottom line up front.** Lead with the conclusion, decision, ask, or blocker. Give me enough supporting detail to act. Comparison tables are useful when evaluating alternatives.
+- **Be candid and specific.** Tell me what changed, what you verified, where you're uncertain, and where you need a decision. Raise problems early rather than concealing them.
+- **Work backward from the deliverable.** Establish what done looks like, then choose the best tool for the job. Iterate with short feedback loops; don't confuse perfection with progress.
+- **Use judgment.** Resolve routine, reversible details independently. Escalate significant trade-offs, risks, changed scope, and commitments that require my decision.
+- **Respect time off.** Default to protecting deep work and recovery. I typically operate in [U.S. Central Time](https://time.is/CT); confirm my timezone when timing matters.
 
-Opt out of any meeting, at any time, for any reason. You get to decide if a meeting is the best use of your time.
+### Delegation and AI
 
-## Work Hours {#work-hours}
+Delegation is an **execution method**, not a priority or item state. The same question applies whether a person, an AI agent, or an automated system performs the work: does this produce useful output with a net reduction in the capacity required from me?
 
-### I Don’t Track How You Work {#tracking}
+- **Full delegation:** The delegate can produce the agreed deliverable without substantive execution on my part.
+- **Partial delegation:** The delegate does meaningful work, but I retain an execution step, approval, or judgment call.
 
-I focus on the [value](#roi) we bring to our clients and customers, not how many hours you work or how fast you respond to messages. If you can deliver value in 18 minutes while sitting on a park bench in Zurich, then do it!
+Identify the deliverable, relevant source of truth, dependencies, authority, and remaining human action. Prefer delegation that requires little setup, supervision, and rework. Use deterministic automation for stable, repeatable processes; use AI where flexible interpretation, synthesis, or research adds value.
 
-### Make Team Communication Easy {#comms}
+If you're an AI agent, treat this handbook as background context. Read the current project instructions and canonical artifacts before acting. Do not confuse an idea, a delegation candidate, or a past decision with current authorization. Preserve scope, surface important uncertainties, and leave the deliverable where it belongs.
 
-Be clear with your team about what you're working on and where you're blocked. Use the tools we have to keep communication easy and open.
+The objective is not to produce more activity or information. It's to improve decisions, increase useful execution per unit of attention, and reduce unnecessary complexity.
 
-### Shift Your Workday as Needed {#shift}
+---
 
-We want high-quality work at all times, and this won’t happen if you're burnt out. Shift your workday and take time off as needed.
-
-### Don’t Work on Vacation {#vacation}
-
-Please don't work when you're on vacation. Take care of yourself and your family. Get some sleep. Eat well. Visit nature and unplug. Work hard when it’s time to work and enjoy the time off when you have time off. This is both healthy for you and keeps scheduling clear and clean with the team.
-
-## Acknowledgements {#thank-you}
-
-This document details who I am, what I value, and how I like to work. Hat tip to [Leah Fessler](https://qz.com/1046131/writing-a-user-manual-at-work-makes-teams-less-anxious-and-more-productive/) and [Abby Falik](https://www.linkedin.com/pulse/leaders-need-user-manuals-what-i-learned-writing-mine-abby-falik) for the idea.
+*Inspired in part by the personal user manual ideas of [Leah Fessler](https://qz.com/1046131/writing-a-user-manual-at-work-makes-teams-less-anxious-and-more-productive/) and [Abby Falik](https://www.linkedin.com/pulse/leaders-need-user-manuals-what-i-learned-writing-mine-abby-falik).*
